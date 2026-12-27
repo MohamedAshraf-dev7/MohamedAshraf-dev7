@@ -1,8 +1,3 @@
-
-<!--
-**MohamedAshraf-dev7/MohamedAshraf-dev7** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
 Hi, I’m Mohamed Ashraf
 
 Data Engineer based in Cairo, Egypt. I build pipelines and warehouses that turn raw data into models and dashboards people can use.
@@ -24,4 +19,4 @@ Contact
 
 LinkedIn
 
--->
+
