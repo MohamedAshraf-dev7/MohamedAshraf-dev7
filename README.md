@@ -30,6 +30,8 @@ Nine source files cleaned in parallel with Airflow, modelled as a star schema, l
 
 A local pandas pipeline migrated to PySpark and Delta Lake, with a star schema and 40 DAX measures.
 
+<a href="https://github.com/MohamedAshraf-dev7/nba-databricks-lakehouse"><img src="https://raw.githubusercontent.com/MohamedAshraf-dev7/nba-databricks-lakehouse/main/docs/images/League.png" width="600" alt="NBA league trends dashboard"></a>
+
 ## How I build
 
 ```mermaid
