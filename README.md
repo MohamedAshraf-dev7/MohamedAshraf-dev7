@@ -12,25 +12,25 @@ Currently a Data Engineer Intern at Global Brands Group. Previously a Data Analy
 
 2.1 million collision, vehicle and casualty records in a SQL Server warehouse, loaded with SSIS and served through SSAS Tabular and a four-page Power BI report.
 
-<a href="https://github.com/MohamedAshraf-dev7/uk-road-safety-data-warehouse"><img src="https://raw.githubusercontent.com/MohamedAshraf-dev7/uk-road-safety-data-warehouse/main/powerbi/images/overview.png" width="600" alt="UK Road Safety Data Warehouse dashboard"></a>
+<a href="https://github.com/MohamedAshraf-dev7/uk-road-safety-data-warehouse"><img src="https://raw.githubusercontent.com/MohamedAshraf-dev7/uk-road-safety-data-warehouse/main/docs/images/dashboard_01_overview.png" width="600" alt="UK Road Safety Data Warehouse dashboard"></a>
 
 ### [Airbnb NYC on Microsoft Fabric](https://github.com/MohamedAshraf-dev7/airbnb-nyc-fabric-project)
 
 Bronze, silver and gold lakehouse with Dataflow Gen2, automated data quality checks and a Power BI report.
 
-<a href="https://github.com/MohamedAshraf-dev7/airbnb-nyc-fabric-project"><img src="https://raw.githubusercontent.com/MohamedAshraf-dev7/airbnb-nyc-fabric-project/main/docs/images/Market_Overview.png" width="600" alt="Airbnb NYC on Microsoft Fabric dashboard"></a>
+<a href="https://github.com/MohamedAshraf-dev7/airbnb-nyc-fabric-project"><img src="https://raw.githubusercontent.com/MohamedAshraf-dev7/airbnb-nyc-fabric-project/main/docs/images/dashboard_02_market_overview.png" width="600" alt="Airbnb NYC on Microsoft Fabric dashboard"></a>
 
 ### [Olist E-Commerce Pipeline](https://github.com/MohamedAshraf-dev7/olist-ecommerce-pipeline)
 
 Nine source files cleaned in parallel with Airflow, modelled as a star schema, loaded into PostgreSQL and checked by 60 automated tests.
 
-<a href="https://github.com/MohamedAshraf-dev7/olist-ecommerce-pipeline"><img src="https://raw.githubusercontent.com/MohamedAshraf-dev7/olist-ecommerce-pipeline/main/docs/images/ExecutiveOverview.png" width="600" alt="Olist E-Commerce Pipeline dashboard"></a>
+<a href="https://github.com/MohamedAshraf-dev7/olist-ecommerce-pipeline"><img src="https://raw.githubusercontent.com/MohamedAshraf-dev7/olist-ecommerce-pipeline/main/docs/images/dashboard_02_executive_overview.png" width="600" alt="Olist E-Commerce Pipeline dashboard"></a>
 
 ### [NBA Lakehouse on Databricks](https://github.com/MohamedAshraf-dev7/nba-databricks-lakehouse)
 
 A local pandas pipeline migrated to PySpark and Delta Lake, with a star schema and 40 DAX measures.
 
-<a href="https://github.com/MohamedAshraf-dev7/nba-databricks-lakehouse"><img src="https://raw.githubusercontent.com/MohamedAshraf-dev7/nba-databricks-lakehouse/main/docs/images/League.png" width="600" alt="NBA league trends dashboard"></a>
+<a href="https://github.com/MohamedAshraf-dev7/nba-databricks-lakehouse"><img src="https://raw.githubusercontent.com/MohamedAshraf-dev7/nba-databricks-lakehouse/main/docs/images/dashboard_02_league.png" width="600" alt="NBA league trends dashboard"></a>
 
 ## How I build
 
